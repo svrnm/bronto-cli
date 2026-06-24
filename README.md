@@ -1,5 +1,8 @@
 # bronto — a CLI for the Bronto logging platform
 
+> [!NOTE]
+> This is an inofficial experimantal implementation. It works as outlined below.
+
 `bronto` is a small, friendly command-line client for [Bronto](https://docs.bronto.io).
 It wraps the Bronto REST API (`https://api.eu.bronto.io` / `https://api.us.bronto.io`)
 and gives you quick access to the endpoints you reach for most often:
