@@ -1,4 +1,4 @@
-# bronto — a CLI for the Bronto logging platform
+# bronto — a CLI for the Bronto observability data platform
 
 > [!NOTE]
 > This is an inofficial experimantal implementation. It works as outlined below.

@@ -34,7 +34,7 @@ from bronto.output import (
 app = typer.Typer(
     name="bronto",
     help=(
-        "Command-line client for the Bronto logging platform.\n\n"
+        "Command-line client for the Bronto observability data platform.\n\n"
         "Reads credentials from $BRONTO_API_KEY, the nearest .env file, "
         "or ~/.config/bronto/config.toml."
     ),
